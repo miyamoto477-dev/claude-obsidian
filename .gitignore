@@ -111,6 +111,13 @@ claude-canvas/
 .cursor/skills/
 .windsurf/skills/
 
+# Third-party Agent Skills installed locally with `npx skills add`.
+# Developer convenience only — never part of the product tree or a release.
+# Restore with: npx skills add alirezarezvani/claude-skills
+.agents/
+.claude/skills/
+skills-lock.json
+
 # User-specific attachments
 _attachments/
 
